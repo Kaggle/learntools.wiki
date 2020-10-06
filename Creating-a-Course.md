@@ -16,3 +16,31 @@ Let's say we're going to create a new course on Kaggle Learn called **Data Scien
 2. Install an editable version of learntools: `pip install --editable .` (note the period).
 3. Navigate to `learntools/learntools`.
 4. **TODO**
+
+### Datasets
+
+Create a folder to contain local copies of the course data: `mkdir learntools/notebooks/input`. These will just be for your own use while developing and shouldn't be committed to the repository.
+
+### Jenkins
+
+Add track name `'data_science'` to `TRACKS` and `TESTABLE_NOTEBOOK_TRACKS` in `learntools/notebooks/test.sh`.
+
+Create a new file `setup_data.sh` in `learntools/notebooks/data_science/`:
+```sh
+#!/bin/bash
+# Download the datasets used in the ML notebooks to correct relative_paths (../input/...)
+
+mkdir -p input
+
+DATASETS="ryanholbrook/ds-course-data ryanholbrook/some-other-data"
+
+for slug in $DATASETS
+do
+    name=`echo $slug | cut -d '/' -f 2`
+    dest="input/$name"
+    mkdir -p $dest
+    kaggle d download -p $dest --unzip $slug
+done
+```
+
+You'll need to keep this list of datasets in `DATASETS` up-to-date with those you use in your course (that is, those defined in `track_meta.py`).
