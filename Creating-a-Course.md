@@ -12,5 +12,7 @@ Let's say we're going to create a new course on Kaggle Learn called **Data Scien
 
 ### Checking Code
 
-1. Navigate to `learntools/learntools/`.
-2. **TODO**
+1. Navigate to the learntools root directory `learntools/` (the directory containing `setup.py`).
+2. Install an editable version of learntools: `pip install --editable .` (note the period).
+3. Navigate to `learntools/learntools`.
+4. **TODO**
