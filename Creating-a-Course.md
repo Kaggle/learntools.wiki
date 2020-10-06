@@ -1,4 +1,4 @@
-Let's say we're going to create a new course on Kaggle Learn called **Data Science*
+Let's say we're going to create a new course on Kaggle Learn called **Data Science**.
 
 ### Notebooks
 
@@ -8,7 +8,7 @@ Let's say we're going to create a new course on Kaggle Learn called **Data Scien
 4. There should be a Bash script called `new_track.sh`. Run `/.new_track.sh data_science`.
 5. Stage the new files: `git add data_science`.
 5. Commit the changes: `git commit -m "Create track ds-course."`
-6. Create pull request on GitHub named `[Data Science] New course`.
+6. Create a pull request on GitHub named `[Data Science] New course`.
 
 ### Checking Code
 
