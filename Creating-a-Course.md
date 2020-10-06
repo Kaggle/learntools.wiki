@@ -1,3 +1,5 @@
+**TODO** Automate this as much as possible.
+
 Let's say we're going to create a new course on Kaggle Learn called **Data Science**.
 
 ### Notebooks
