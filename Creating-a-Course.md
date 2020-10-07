@@ -21,7 +21,7 @@ Let's say we're going to create a new course on Kaggle Learn called **Data Scien
 
 ### Datasets
 
-Create a folder to contain local copies of the course data: `mkdir learntools/notebooks/input`. These will just be for your own use while developing and shouldn't be committed to the repository.
+Create a folder to contain local copies of the course data: `mkdir learntools/notebooks/input`. These will just be for your own use while developing and won't be committed to the repository (it's in `notebooks/.gitignore`).
 
 ### Jenkins
 
