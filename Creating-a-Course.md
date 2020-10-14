@@ -17,7 +17,9 @@ Let's say we're going to create a new course on Kaggle Learn called **Data Scien
 1. Navigate to the learntools root directory `learntools/` (the directory containing `setup.py`).
 2. Install an editable version of learntools: `pip install --editable .` (note the period).
 3. Navigate to `learntools/learntools`.
-4. **TODO**
+4. Create a directory for your course: `mkdir data_science`.
+5. Create an initialization file: `touch data_science/__init__.py`.
+6. Commit the changes.
 
 ### Datasets
 
