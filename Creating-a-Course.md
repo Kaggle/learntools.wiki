@@ -25,7 +25,7 @@ Let's say we're going to create a new course on Kaggle Learn called **Data Scien
 
 Create a folder to contain local copies of the course data: `mkdir learntools/notebooks/input`. This folder will just be for your own use while developing and won't be committed to the repository (it's in `notebooks/.gitignore`).
 
-Create a folder for a course dataset: `mkdir input/ds-course-data`. Put all of the data you plan to use in here. If you develop your notebooks in the `raw` folder (`notebooks/data_science/raw/`), then you can access your datasets just like you would on Kaggle, like `'../input/ds-course-data/data.csv'`.
+Create a folder for a course dataset: `mkdir input/ds-course-data`. Put all of the data you plan to use in here. If you develop your notebooks in the `raw` folder (`notebooks/data_science/raw/`), then you can access your datasets just like you would on Kaggle, like `'../input/ds-course-data/data.csv'`. (NB: This trick relies on using a relative path to the `input` folder. Unlike on Kaggle, absolute paths like `/kaggle/input` won't work.)
 
 ### Jenkins
 
