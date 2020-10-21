@@ -14,8 +14,8 @@ Let's say we're going to create a new course on Kaggle Learn called **Data Scien
 
 ### Checking Code
 
-1. Navigate to the learntools root directory `learntools/` (the directory containing `setup.py`).
-2. Install an editable version of learntools: `pip install --editable .` (note the period).
+1. Navigate to the learntools root directory `learntools/` (the directory containing `setup.py`). Do this from inside a Jupyter notebook, either with `!cd` or `os.chdir`.
+2. Install an editable version of learntools. Inside of a Jupyter notebook, run `!pip install --editable .` (note the period). Installing the local copy of learntools from inside Jupyter helps ensure the Python kernel can find the installation. Due to environment weirdness, installing it from the command line can be broken.
 3. Navigate to `learntools/learntools`.
 4. Create a directory for your course: `mkdir data_science`.
 5. Create an initialization file: `touch data_science/__init__.py`.
