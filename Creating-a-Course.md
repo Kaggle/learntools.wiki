@@ -1,5 +1,3 @@
-**TODO** Automate this as much as possible.
-
 Let's say we're going to create a new course on Kaggle Learn called **Data Science**.
 
 ### Notebooks
@@ -50,3 +48,9 @@ done
 ```
 
 You'll need to keep this list of datasets in `DATASETS` up-to-date with those you use in your course (that is, those defined in `track_meta.py`).
+
+After you've saved the file, at the command prompt run:
+```sh
+chmod a+x setup_data.sh
+```
+This will make the file executable by Jenkins.
