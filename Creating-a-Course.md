@@ -25,6 +25,15 @@ Create a folder to contain local copies of the course data: `mkdir learntools/no
 
 Create a folder for a course dataset: `mkdir input/ds-course-data`. Put all of the data you plan to use in here. If you develop your notebooks in the `raw` folder (`notebooks/data_science/raw/`), then you can access your datasets just like you would on Kaggle, like `'../input/ds-course-data/data.csv'`. (NB: This trick relies on using a relative path to the `input` folder. Unlike on Kaggle, absolute paths like `/kaggle/input` won't work.)
 
+Now navigate to to the dataset folder and zip up the datasets:
+```sh
+cd input/ds-course-data
+zip -r ds-course-data.zip *
+```
+
+Create a dataset on Kaggle with a name that matches the folder you created, like: `DS Course Data`, and upload the zip file. Whenever you add files to your dataset, just repeat the process.
+
+
 ### Jenkins
 
 Add track name `'data_science'` to `TRACKS` and `TESTABLE_NOTEBOOK_TRACKS` in `learntools/notebooks/test.sh`.
