@@ -12,9 +12,10 @@ Containers can be started and stopped. Stopping a container is like turning off 
 
 2. Create a folder called `kaggle` (or whatever) in your home directory and clone a copy of learntools into it `git clone https://github.com/Kaggle/learntools.git`. This will be your shared folder.
 
-3. Create a container: `docker run -d -v /home/yourname/kaggle/:/home/kaggle/ gcr.io/kaggle-images/python:latest`
+3. Create a container: `docker run -d -v /home/yourname/kaggle/:/home/jupyter/ -w /home/jupyter gcr.io/kaggle-images/python:latest`
   - `-d` is the same as `--detach`. This gives you back control of your shell after starting the container.
   - `-v` is the same as `--volume`. This is how you share a folder. The syntax is `-v <HOST PATH>:<CONTAINER PATH>`. (The "host" is what Docker calls your "real" computer.)
+  - `-w` is the same as `--workdir`. This sets the working directory to your shared folder.
   - Add `--gpus all` if you're using the GPU image.
 
 4. In your web browser, go to `172.17.0.2:8080`. You should see JupyterLab come up. You can create notebooks, run IPython consoles, and run Bash terminals from here.
