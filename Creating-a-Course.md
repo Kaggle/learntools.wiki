@@ -71,7 +71,7 @@ do
 done
 ```
 
-You'll need to keep this list of datasets in `DATASETS` up-to-date with those you use in your course (that is, those defined in `track_meta.py`).
+You'll need to keep this list of datasets in `DATASETS` up-to-date with those you use in your course (that is, those defined in `track_meta.py`). For competition datasets, user @dansbecker needs to accept the competition rules for Jenkins to be able to access the dataset. (Check this in case of a `403 - Forbidden` error.)
 
 After you've saved the file, at the command prompt run:
 ```sh
